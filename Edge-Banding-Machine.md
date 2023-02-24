@@ -1,0 +1,1 @@
+Discover all range automatic wood [Edge Banding Machine](https://www.biesse.com/in/wood/edgebanding-machines) for the application of banding. Our edge banding trimmer machine is designed for customized production.
